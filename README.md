@@ -1,7 +1,5 @@
 using System; using System.Collections.Generic;
-
 class Vehicle { public string Brand; public int Speed;
-
 public Vehicle(string brand, int speed)
 {
     Brand = brand;
@@ -11,7 +9,6 @@ public Vehicle(string brand, int speed)
 public virtual void MakeSound()
 {
     Console.WriteLine("Neqliyyat vasitəsi ses cixarir.");
-}
 }
 
 class Car : Vehicle { public Car(string brand, int speed) : base(brand, speed) { }
